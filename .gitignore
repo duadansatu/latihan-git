@@ -1,0 +1,9 @@
+# ignore all file inside folder
+/Netcdf
+
+# ignore specific file
+sample.csv
+
+# ignore all file with extension inside a certain folder
+/CSV/*.csv
+
